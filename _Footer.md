@@ -1,1 +1,1 @@
-Confidential and Project copyright: [https://www.mri.psu.edu/centers/atomic](<img src="https://www.mri.psu.edu/sites/default/files/images/ATOMIC-400x400-crop.jpg"  width="10%" height="30%">) [ATOMIC](https://www.mri.psu.edu/centers/atomic)
+Confidential and Project copyright: <img src="https://www.mri.psu.edu/sites/default/files/images/ATOMIC-400x400-crop.jpg"  width="10%" height="30%"> [ATOMIC](https://www.mri.psu.edu/centers/atomic)
